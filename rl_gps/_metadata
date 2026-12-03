@@ -1,0 +1,8 @@
+{
+  "author" : "rl.starbound",
+  "description" : "This mod provides a Universal Positioning System receiver, so that players can see their celestial and terrestrial locations, the time of day, and other local information.\n\nWhen this mod is installed along with either of the Stardust Core Lite or Stardust Core mods, you can access the Universal Positioning System using the quickbar.\n\nFind documentation and the source code at:\nhttps://github.com/rl-starbound/rl_gps",
+  "friendlyName" : "Universal Positioning System",
+  "includes" : ["QuickbarMini", "StardustLib"],
+  "name" : "rl_gps",
+  "version" : "1.0.0"
+}

@@ -1,0 +1,11 @@
+[
+  { "op" : "add",
+    "path" : "/items/rl_gps:rl_gps",
+    "value" : {
+      "label" : "Universal Positioning",
+      "icon" : "/interface/scripted/rl_gps/quickbaricon.png",
+      "weight" : 0,
+      "action" : [ "pane", "/interface/scripted/rl_gps/rl_gpsgui.config" ]
+    }
+  }
+]

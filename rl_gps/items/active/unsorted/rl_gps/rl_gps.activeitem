@@ -1,0 +1,22 @@
+{
+  "itemName" : "rl_gps",
+  "price" : 200,
+  "maxStack" : 1,
+  "rarity" : "Essential",
+  "description" : "A handheld terminal capable of receiving Universal Positioning System signals.",
+  "shortdescription" : "UPS Receiver",
+  "twoHanded" : false,
+  "category" : "tool",
+  "itemTags" : ["tool"],
+
+  "inventoryIcon" : "rl_gpsicon.png",
+  "animation" : "rl_gps.animation",
+  "animationParts" : {
+    "terminal" : "rl_gps.png",
+    "terminalfullbright" : "rl_gpsfullbright.png"
+  },
+  "animationCustom" : {},
+
+  "scripts" : ["rl_gps.lua"],
+  "scriptDelta" : 1
+}

@@ -1,0 +1,7 @@
+{
+  "author" : "rl.starbound",
+  "description" : "This mod is an extension of the Universal Positioning System mod. It enables the use of the Universal Positioning System receiver for those who cannot install either of the Stardust Core Lite or Stardust Core mods.\n\nWhen this mod is installed, you can buy a UPS receiver from Infinity Express, and access position information by equipping and using it.\n\nFind documentation and the source code at:\nhttps://github.com/rl-starbound/rl_gps",
+  "friendlyName" : "Universal Positioning System - No Quickbar",
+  "name" : "rl_gps_noquickbar",
+  "version" : "1.0.0"
+}
